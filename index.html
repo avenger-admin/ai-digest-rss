@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <title>Good morning — AI brief · 27 Nov 2026</title>
-  <meta name="description" content="Spinal Frontier morning AI brief for Friday 27 Nov 2026."/>
+  <title>Good morning — AI brief · 30 Nov 2026</title>
+  <meta name="description" content="Spinal Frontier morning AI brief for Monday 30 Nov 2026."/>
   <link rel="stylesheet" href="style.css"/>
 </head>
 <body>
@@ -14,60 +14,49 @@
         <p class="kicker">Morning paper</p>
         <h1>Good morning — AI brief</h1>
       </div>
-      <div class="date-chip">Friday 27 Nov 2026 · Perth</div>
+      <div class="date-chip">Monday 30 Nov 2026 · Perth</div>
     </header>
 
-    <p class="lede">Happy Friday! Anthropic has shared how Claude helped rebuild the API that serves Claude, and OpenAI is putting ChatGPT and Codex on one shared allowance from December. Plus: the US says yes to a million AI-computing satellites, a small open coding model from JetBrains that runs locally, and a Latent Space chat on building agents that sell.</p>
+    <p class="lede">Happy Monday! A Chinese lab has built a big model that “thinks in loops” instead of just getting bigger, and Cognition has a new coding model that’s surprisingly good at security work. Plus: OpenAI fires back at Apple in court, and Nvidia pauses AI server shipments to our neighbours in Southeast Asia.</p>
 
     <figure class="hero">
-      <img src="media/2026-11-27.jpg" width="1280" height="640" alt="Gradient title card reading “Trust, then ship” for the 27 November 2026 AI morning paper."/>
+      <img src="media/2026-11-30.jpg" width="1280" height="640" alt="Gradient title card reading “Thinking in loops” for the 30 November 2026 AI morning paper."/>
     </figure>
 
     <section class="stories" aria-label="Today’s stories">
       <article class="story">
-        <h2>Claude helped move Anthropic’s main API from Python to Rust, with no downtime</h2>
-        <p>Anthropic’s Messages API, the front door for customers and for its own apps like Claude Code, was written in Python in 2023. Traffic has grown roughly 1,800 times since early 2024, so the team moved it to Rust. Claude wrote a first version of the core request path in about a week.</p>
-        <p>Proving it behaved exactly like the old one was the real work. Anthropic turned the live API into a verifier: both versions handled the same traffic, differences were flagged, and agents were sent off to propose fixes for engineers to review. The new service uses about 70% less CPU per request and cuts median time to first token by about 20%.</p>
-        <p class="source"><a href="https://www.anthropic.com/research/migrating-api-to-rust" rel="noopener">Anthropic →</a></p>
+        <h2>GLM-5.4: a model that thinks in loops instead of just getting bigger</h2>
+        <p>Z.ai has unveiled GLM-5.4, its first flagship built on a “Loop Transformer”. Instead of running each layer once, the model runs a shared block of layers several times over, refining its thinking on each pass. That buys deeper reasoning without adding parameters, and Z.ai says it performs like models with 2 to 3 trillion parameters. They frame it as the start of “generalized coding”, where code becomes the base for solving much broader problems.</p>
+        <p>Z.ai is candid that it can get stuck in long “marathon thinking” loops, though the extra reflection does tend to improve accuracy. The API is coming soon, and open weights are planned once safety work is done. Interconnects’ Nathan Lambert put it nicely in a note last week: readable chain-of-thought is probably a temporary inefficiency, and looped architectures are “the first step” away from it.</p>
+        <p class="source"><a href="https://z.ai/blog/glm-5.4" rel="noopener">Z.ai blog →</a></p>
       </article>
 
       <article class="story">
-        <h2>ChatGPT and Codex will share one allowance from December</h2>
-        <p>OpenAI says Plus, Pro and Business plans will soon have one usage allowance across ChatGPT and Codex, measured in tokens. Bigger models and harder tasks use more of it, while Instant chat won’t count at all. You’ll see what’s left and when it resets under Settings → Usage, and if you run out you can wait, upgrade or buy credits.</p>
-        <p>OpenAI expects most people won’t hit resets more often than today, but heavy users of both chat and coding may feel it. It hasn’t published the new allowance sizes yet.</p>
-        <p class="source"><a href="https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits" rel="noopener">OpenAI Help Center →</a></p>
+        <h2>Cognition’s SWE-2.1 doubles up on coding, and it’s good at security too</h2>
+        <p>Cognition, the team behind Devin, released SWE-2.1. Like SWE-2 it’s trained with reinforcement learning on top of Kimi K3, and Cognition reports big jumps over SWE-2: roughly double on Terminal-Bench 4.1 (50.0 vs 24.2) and FrontierCode 2.0 (41.3 vs 24.1). It still sits behind the top frontier models on most of its own charts, but it’s close on several.</p>
+        <p>The surprise is security. It scores 80% on ExploitBench and can work through a full exploit chain over several hours on its own, so Cognition added extra safeguards around its training setup. It’s available in Devin Desktop, CLI and Cloud, with an “Ultrafast” mode that runs the same model about 10 times faster. All benchmark numbers are Cognition’s own.</p>
+        <p class="source"><a href="https://cognition.com/blog/swe-2-1" rel="noopener">Cognition →</a></p>
       </article>
 
       <article class="story">
-        <h2>The US approves a million SpaceX satellites to run AI in orbit</h2>
-        <p>The FCC has licensed SpaceX’s Starmind plan for up to one million satellites that act as solar-powered data centres in low-Earth orbit, processing AI work and relaying results to Earth via Starlink. It’s the first approval of its kind. Deployment must start by November 2033, with 10% up by November 2035 and half by November 2038. SpaceX wants to launch the first one next year.</p>
-        <p>Not everyone is cheering. Amazon called it a “lofty ambition rather than a real plan”, and astronomers warn it would badly hurt views of the night sky. It’s a sign of how hard the hunt for AI computing power has become as data centres on the ground face more opposition.</p>
-        <p class="source"><a href="https://www.bbc.co.uk/news/articles/cwp836l8n1jgo" rel="noopener">BBC News →</a></p>
+        <h2>OpenAI countersues Apple over trade secrets and suppliers</h2>
+        <p>After Apple sued OpenAI earlier this year over alleged trade-secret theft, OpenAI has hit back. Its countersuit, filed on Friday in California, says Apple pressured shared suppliers not to work with OpenAI on its upcoming devices, used tough employment restrictions to keep engineers away, and took OpenAI hardware secrets through a former employee who returned to Apple.</p>
+        <p>Apple called it “a transparent attempt to distract” from its own case. It’s quite a turn for two companies that teamed up to put ChatGPT into Siri in 2024, and a sign that the race to build AI gadgets is getting serious.</p>
+        <p class="source"><a href="https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/" rel="noopener">TechCrunch →</a></p>
       </article>
 
       <article class="story">
-        <h2>JetBrains releases a fast, open coding model you can run yourself</h2>
-        <p>JetBrains released Mellum2.1 Instruct, the quicker sibling of October’s Mellum2.1 Thinking. It’s a 12B mixture-of-experts model with only 2.5B parameters active at a time, and it gives straight answers without showing its reasoning. JetBrains pitches it for the simpler parts of a coding agent’s day: small fixes, commands and questions about the code. It produces about half as many tokens as the Thinking version and scores almost as well on SWE-bench Verified.</p>
-        <p>The weights are Apache 2.0 on Hugging Face, with GGUF builds for local tools and a multi-token prediction head to speed up generation. For teams that want coding help to stay on their own machines, it’s a neat “fast worker” to pair with a bigger model. The benchmark claims are JetBrains’ own.</p>
-        <p class="source"><a href="https://blog.jetbrains.com/ai/2026/11/mellum2-1-instruct-is-out-bringing-faster-answers-for-coding-agents/" rel="noopener">JetBrains Blog →</a></p>
-      </article>
-
-      <article class="story">
-        <h2>Latent Space: how Clay builds agents for sales teams</h2>
-        <p>In this week’s Latent Space episode, Clay’s Head of AI, Jeff Barg, explains how the company builds sales and marketing tools that any agent can use. Usage is already split about 50/50 between Clay’s own agent and outside harnesses such as Claude Code. By his napkin maths, checking all 40 million companies in Clay’s database against a customer profile would cost about $1,500.</p>
-        <p>Other good bits: why customers hate picking a model (Clay plans to choose for them), why they run agents on a home-grown system built on BullMQ instead of Temporal or LangGraph, and why agents still can’t debug other agents.</p>
-        <p class="source"><a href="https://latent.space/p/how_clay_builds_gtm_agents_jeff_barg_head_of_ai/" rel="noopener">Latent Space →</a></p>
+        <h2>Nvidia pauses AI server shipments to Malaysia, Singapore, Thailand and Indonesia</h2>
+        <p>According to the Wall Street Journal, Nvidia has told partners including Dell and Super Micro to stop shipping servers to four Southeast Asian countries for now, while it checks they’re meeting new US export rules. The trigger: Chinese companies have been renting Nvidia chips from data centres in the region, a loophole the US Commerce Department closed this month. One think tank estimates such remote data centres supply about 24% of China’s AI computing power.</p>
+        <p>There’s no end date yet. It’s close to home for us, as the region has been one of the fastest-growing places for new AI data centres.</p>
+        <p class="source"><a href="https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/" rel="noopener">TechCrunch →</a></p>
       </article>
     </section>
 
-    <aside class="callout" aria-label="Quick tip">
-      <strong>Worth stealing: let production check the AI’s work</strong>
-      <p>Anthropic’s Rust story is less about Rust and more about verification. Claude wrote the first core path in about a week; the hard part was proving it matched the live service. They mirrored real traffic to both versions, compared results at checkpoints, and had agents chase each mismatch while engineers reviewed the fixes. If the team is eyeing any AI-assisted migration, shadow traffic plus diff-and-fix loops is a pattern worth copying.</p>
-    </aside>
 
     <footer class="footer">
       <span>Published for Spinal Frontier</span>
-      <span><a href="archive/2026-11-27.html">Today’s archive page</a> · <a href="archive/">Archives</a></span>
+      <span><a href="archive/2026-11-30.html">Today’s archive page</a> · <a href="archive/">Archives</a></span>
     </footer>
   </main>
 </body>

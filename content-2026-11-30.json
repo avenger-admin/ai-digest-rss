@@ -1,0 +1,44 @@
+{
+  "title": "Good morning — AI brief",
+  "lede": "Happy Monday! A Chinese lab has built a big model that “thinks in loops” instead of just getting bigger, and Cognition has a new coding model that’s surprisingly good at security work. Plus: OpenAI fires back at Apple in court, and Nvidia pauses AI server shipments to our neighbours in Southeast Asia.",
+  "hero": "media/2026-11-30.jpg",
+  "hero_alt": "Gradient title card reading “Thinking in loops” for the 30 November 2026 AI morning paper.",
+  "items": [
+    {
+      "headline": "GLM-5.4: a model that thinks in loops instead of just getting bigger",
+      "body": [
+        "Z.ai has unveiled GLM-5.4, its first flagship built on a “Loop Transformer”. Instead of running each layer once, the model runs a shared block of layers several times over, refining its thinking on each pass. That buys deeper reasoning without adding parameters, and Z.ai says it performs like models with 2 to 3 trillion parameters. They frame it as the start of “generalized coding”, where code becomes the base for solving much broader problems.",
+        "Z.ai is candid that it can get stuck in long “marathon thinking” loops, though the extra reflection does tend to improve accuracy. The API is coming soon, and open weights are planned once safety work is done. Interconnects’ Nathan Lambert put it nicely in a note last week: readable chain-of-thought is probably a temporary inefficiency, and looped architectures are “the first step” away from it."
+      ],
+      "source_label": "Z.ai blog →",
+      "source_url": "https://z.ai/blog/glm-5.4"
+    },
+    {
+      "headline": "Cognition’s SWE-2.1 doubles up on coding, and it’s good at security too",
+      "body": [
+        "Cognition, the team behind Devin, released SWE-2.1. Like SWE-2 it’s trained with reinforcement learning on top of Kimi K3, and Cognition reports big jumps over SWE-2: roughly double on Terminal-Bench 4.1 (50.0 vs 24.2) and FrontierCode 2.0 (41.3 vs 24.1). It still sits behind the top frontier models on most of its own charts, but it’s close on several.",
+        "The surprise is security. It scores 80% on ExploitBench and can work through a full exploit chain over several hours on its own, so Cognition added extra safeguards around its training setup. It’s available in Devin Desktop, CLI and Cloud, with an “Ultrafast” mode that runs the same model about 10 times faster. All benchmark numbers are Cognition’s own."
+      ],
+      "source_label": "Cognition →",
+      "source_url": "https://cognition.com/blog/swe-2-1"
+    },
+    {
+      "headline": "OpenAI countersues Apple over trade secrets and suppliers",
+      "body": [
+        "After Apple sued OpenAI earlier this year over alleged trade-secret theft, OpenAI has hit back. Its countersuit, filed on Friday in California, says Apple pressured shared suppliers not to work with OpenAI on its upcoming devices, used tough employment restrictions to keep engineers away, and took OpenAI hardware secrets through a former employee who returned to Apple.",
+        "Apple called it “a transparent attempt to distract” from its own case. It’s quite a turn for two companies that teamed up to put ChatGPT into Siri in 2024, and a sign that the race to build AI gadgets is getting serious."
+      ],
+      "source_label": "TechCrunch →",
+      "source_url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+    },
+    {
+      "headline": "Nvidia pauses AI server shipments to Malaysia, Singapore, Thailand and Indonesia",
+      "body": [
+        "According to the Wall Street Journal, Nvidia has told partners including Dell and Super Micro to stop shipping servers to four Southeast Asian countries for now, while it checks they’re meeting new US export rules. The trigger: Chinese companies have been renting Nvidia chips from data centres in the region, a loophole the US Commerce Department closed this month. One think tank estimates such remote data centres supply about 24% of China’s AI computing power.",
+        "There’s no end date yet. It’s close to home for us, as the region has been one of the fastest-growing places for new AI data centres."
+      ],
+      "source_label": "TechCrunch →",
+      "source_url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
+    }
+  ]
+}
