@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <title>Good morning — AI brief · 30 Nov 2026</title>
-  <meta name="description" content="Spinal Frontier morning AI brief for Monday 30 Nov 2026."/>
+  <title>Good morning — AI brief · 1 Dec 2026</title>
+  <meta name="description" content="Spinal Frontier morning AI brief for Tuesday 1 Dec 2026."/>
   <link rel="stylesheet" href="style.css"/>
 </head>
 <body>
@@ -14,49 +14,53 @@
         <p class="kicker">Morning paper</p>
         <h1>Good morning — AI brief</h1>
       </div>
-      <div class="date-chip">Monday 30 Nov 2026 · Perth</div>
+      <div class="date-chip">Tuesday 1 Dec 2026 · Perth</div>
     </header>
 
-    <p class="lede">Happy Monday! A Chinese lab has built a big model that “thinks in loops” instead of just getting bigger, and Cognition has a new coding model that’s surprisingly good at security work. Plus: OpenAI fires back at Apple in court, and Nvidia pauses AI server shipments to our neighbours in Southeast Asia.</p>
+    <p class="lede">Happy Tuesday, and welcome to December! Anthropic is deliberately slowing down its next big model, and OpenAI answered within hours with its own call for limits. Plus: Cursor gets a new name, tiny fully open models from Ai2, and how Google is using AI to fix its own data centres.</p>
 
     <figure class="hero">
-      <img src="media/2026-11-30.jpg" width="1280" height="640" alt="Gradient title card reading “Thinking in loops” for the 30 November 2026 AI morning paper."/>
+      <img src="media/2026-12-01.jpg" width="1280" height="640" alt="Gradient title card reading “Tapping the brakes” for the 1 December 2026 AI morning paper."/>
     </figure>
 
     <section class="stories" aria-label="Today’s stories">
       <article class="story">
-        <h2>GLM-5.4: a model that thinks in loops instead of just getting bigger</h2>
-        <p>Z.ai has unveiled GLM-5.4, its first flagship built on a “Loop Transformer”. Instead of running each layer once, the model runs a shared block of layers several times over, refining its thinking on each pass. That buys deeper reasoning without adding parameters, and Z.ai says it performs like models with 2 to 3 trillion parameters. They frame it as the start of “generalized coding”, where code becomes the base for solving much broader problems.</p>
-        <p>Z.ai is candid that it can get stuck in long “marathon thinking” loops, though the extra reflection does tend to improve accuracy. The API is coming soon, and open weights are planned once safety work is done. Interconnects’ Nathan Lambert put it nicely in a note last week: readable chain-of-thought is probably a temporary inefficiency, and looped architectures are “the first step” away from it.</p>
-        <p class="source"><a href="https://z.ai/blog/glm-5.4" rel="noopener">Z.ai blog →</a></p>
+        <h2>Anthropic hits the brakes on its next model, and OpenAI follows with its own call for limits</h2>
+        <p>In a new essay, “We Must Pace the Frontier, Part 2”, Dario Amodei says Anthropic has pushed back pretraining its next model by at least six weeks, from November to January, to tighten security around its model weights and improve alignment. He says no incident triggered it. More than 100 technical staff are moving from frontier work to alignment, security and safeguards, though smaller internal research carries on. He also proposes a “speed limit” on AI improving the next AI: a 60 to 90 day waiting period before a much more capable model can be used to build its successor.</p>
+        <p>A few hours later, Sam Altman and Greg Brockman published “People must remain in control of the future”, arguing for evolving limits on how far superintelligence can outpace people, loosened only as safety methods improve. TechCrunch notes it’s lighter on specifics, with no enforcement mechanism or first threshold. Two big labs talking about slowing down on the same day is a notable moment.</p>
+        <p class="source"><a href="https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/" rel="noopener">TechCrunch →</a></p>
       </article>
 
       <article class="story">
-        <h2>Cognition’s SWE-2.1 doubles up on coding, and it’s good at security too</h2>
-        <p>Cognition, the team behind Devin, released SWE-2.1. Like SWE-2 it’s trained with reinforcement learning on top of Kimi K3, and Cognition reports big jumps over SWE-2: roughly double on Terminal-Bench 4.1 (50.0 vs 24.2) and FrontierCode 2.0 (41.3 vs 24.1). It still sits behind the top frontier models on most of its own charts, but it’s close on several.</p>
-        <p>The surprise is security. It scores 80% on ExploitBench and can work through a full exploit chain over several hours on its own, so Cognition added extra safeguards around its training setup. It’s available in Devin Desktop, CLI and Cloud, with an “Ultrafast” mode that runs the same model about 10 times faster. All benchmark numbers are Cognition’s own.</p>
-        <p class="source"><a href="https://cognition.com/blog/swe-2-1" rel="noopener">Cognition →</a></p>
+        <h2>Cursor is now Grok Build</h2>
+        <p>Three months after SpaceX completed its Cursor acquisition, the brand is being folded into Grok. Cursor becomes the Grok Build desktop app, and the Grok Build terminal app picks up Cursor’s agent harness and third-party models. The IDE, existing agent sessions and model choices carry on as before.</p>
+        <p>The headline feature is a rewritten Agents Window that no longer sits on VS Code internals: it loads faster, uses less memory and is pitched as 3x more responsive, built for running dozens of agents in parallel. There’s also multiplayer Projects, hosted Apps, an Agents SDK and computer use. Handy detail if anyone uses it: from 7 December, @Cursor becomes @Build in Slack, GitHub, Linear and Jira.</p>
+        <p class="source"><a href="https://grok.com/news/cursor-is-now-grok-build" rel="noopener">Grok news →</a></p>
       </article>
 
       <article class="story">
-        <h2>OpenAI countersues Apple over trade secrets and suppliers</h2>
-        <p>After Apple sued OpenAI earlier this year over alleged trade-secret theft, OpenAI has hit back. Its countersuit, filed on Friday in California, says Apple pressured shared suppliers not to work with OpenAI on its upcoming devices, used tough employment restrictions to keep engineers away, and took OpenAI hardware secrets through a former employee who returned to Apple.</p>
-        <p>Apple called it “a transparent attempt to distract” from its own case. It’s quite a turn for two companies that teamed up to put ChatGPT into Siri in 2024, and a sign that the race to build AI gadgets is getting serious.</p>
-        <p class="source"><a href="https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/" rel="noopener">TechCrunch →</a></p>
+        <h2>Olmicro: tiny, fully open models you can study on a modest machine</h2>
+        <p>Ai2 has released Olmicro, five fully open base models from 275 million to 2.7 billion parameters. Everything is open: weights, intermediate checkpoints, training data, code and evaluations. They use a hybrid design (80% recurrent Gated DeltaNet layers, 20% full attention) and support up to 64K tokens of context with less memory.</p>
+        <p>Ai2 says the 2.7B model matches strong open models of similar size while training on fewer tokens. It’s the first of four releases in a week of fully open research, so there’s more to come.</p>
+        <p class="source"><a href="https://huggingface.co/blog/allenai/olmicro" rel="noopener">Ai2 on Hugging Face →</a></p>
       </article>
 
       <article class="story">
-        <h2>Nvidia pauses AI server shipments to Malaysia, Singapore, Thailand and Indonesia</h2>
-        <p>According to the Wall Street Journal, Nvidia has told partners including Dell and Super Micro to stop shipping servers to four Southeast Asian countries for now, while it checks they’re meeting new US export rules. The trigger: Chinese companies have been renting Nvidia chips from data centres in the region, a loophole the US Commerce Department closed this month. One think tank estimates such remote data centres supply about 24% of China’s AI computing power.</p>
-        <p>There’s no end date yet. It’s close to home for us, as the region has been one of the fastest-growing places for new AI data centres.</p>
-        <p class="source"><a href="https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/" rel="noopener">TechCrunch →</a></p>
+        <h2>Google’s data centres are learning to diagnose themselves</h2>
+        <p>Via Jack Clark’s Import AI: Google has published details on HardwareDx, an AI system that works out which part of a machine has failed in its data centres. It’s a graph foundation model that learns across different hardware layouts, and Google reports it flags faulty parts with over 95% precision and over 95% recall.</p>
+        <p>After six months across 50+ machine-learning clusters, Google says it cut production downtime by 18.3% on GPUs and 16.1% on TPUs, and sped up hardware QA by about a quarter. Also in this issue: a benchmark from the National University of Singapore showing even the best models succeed at only about 1 in 5 simulated robot tasks.</p>
+        <p class="source"><a href="https://importai.substack.com/p/import-ai-483-googles-self-healing" rel="noopener">Import AI 483 →</a></p>
       </article>
     </section>
 
+    <aside class="callout" aria-label="Quick tip">
+      <strong>Worth a think: AI is still “single-player”</strong>
+      <p>Ethan Mollick’s new One Useful Thing post names something many of us are seeing: inside most companies, a few two- or three-person teams have become dramatically more productive with AI, while the organisation around them struggles to keep up. His point is that 10,000 people with 10,000 private AI accounts gives no organisational advantage. He and Lilach Mollick sketch four “multiplayer” models, from AI as a teammate (a Google study put an AI agent on 20+ real teams for five months, with some very awkward social slip-ups) to shared skills everyone works through. For anyone standardising how a team uses AI, the shared-skills idea is the practical one to steal. Source: Ethan Mollick, One Useful Thing — oneusefulthing.org/p/the-organizational-ai-gap</p>
+    </aside>
 
     <footer class="footer">
       <span>Published for Spinal Frontier</span>
-      <span><a href="archive/2026-11-30.html">Today’s archive page</a> · <a href="archive/">Archives</a></span>
+      <span><a href="archive/2026-12-01.html">Today’s archive page</a> · <a href="archive/">Archives</a></span>
     </footer>
   </main>
 </body>

@@ -1,0 +1,48 @@
+{
+  "title": "Good morning — AI brief",
+  "lede": "Happy Tuesday, and welcome to December! Anthropic is deliberately slowing down its next big model, and OpenAI answered within hours with its own call for limits. Plus: Cursor gets a new name, tiny fully open models from Ai2, and how Google is using AI to fix its own data centres.",
+  "hero": "media/2026-12-01.jpg",
+  "hero_alt": "Gradient title card reading “Tapping the brakes” for the 1 December 2026 AI morning paper.",
+  "callout": {
+    "title": "Worth a think: AI is still “single-player”",
+    "body": "Ethan Mollick’s new One Useful Thing post names something many of us are seeing: inside most companies, a few two- or three-person teams have become dramatically more productive with AI, while the organisation around them struggles to keep up. His point is that 10,000 people with 10,000 private AI accounts gives no organisational advantage. He and Lilach Mollick sketch four “multiplayer” models, from AI as a teammate (a Google study put an AI agent on 20+ real teams for five months, with some very awkward social slip-ups) to shared skills everyone works through. For anyone standardising how a team uses AI, the shared-skills idea is the practical one to steal. Source: Ethan Mollick, One Useful Thing — oneusefulthing.org/p/the-organizational-ai-gap"
+  },
+  "items": [
+    {
+      "headline": "Anthropic hits the brakes on its next model, and OpenAI follows with its own call for limits",
+      "body": [
+        "In a new essay, “We Must Pace the Frontier, Part 2”, Dario Amodei says Anthropic has pushed back pretraining its next model by at least six weeks, from November to January, to tighten security around its model weights and improve alignment. He says no incident triggered it. More than 100 technical staff are moving from frontier work to alignment, security and safeguards, though smaller internal research carries on. He also proposes a “speed limit” on AI improving the next AI: a 60 to 90 day waiting period before a much more capable model can be used to build its successor.",
+        "A few hours later, Sam Altman and Greg Brockman published “People must remain in control of the future”, arguing for evolving limits on how far superintelligence can outpace people, loosened only as safety methods improve. TechCrunch notes it’s lighter on specifics, with no enforcement mechanism or first threshold. Two big labs talking about slowing down on the same day is a notable moment."
+      ],
+      "source_label": "TechCrunch →",
+      "source_url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+    },
+    {
+      "headline": "Cursor is now Grok Build",
+      "body": [
+        "Three months after SpaceX completed its Cursor acquisition, the brand is being folded into Grok. Cursor becomes the Grok Build desktop app, and the Grok Build terminal app picks up Cursor’s agent harness and third-party models. The IDE, existing agent sessions and model choices carry on as before.",
+        "The headline feature is a rewritten Agents Window that no longer sits on VS Code internals: it loads faster, uses less memory and is pitched as 3x more responsive, built for running dozens of agents in parallel. There’s also multiplayer Projects, hosted Apps, an Agents SDK and computer use. Handy detail if anyone uses it: from 7 December, @Cursor becomes @Build in Slack, GitHub, Linear and Jira."
+      ],
+      "source_label": "Grok news →",
+      "source_url": "https://grok.com/news/cursor-is-now-grok-build"
+    },
+    {
+      "headline": "Olmicro: tiny, fully open models you can study on a modest machine",
+      "body": [
+        "Ai2 has released Olmicro, five fully open base models from 275 million to 2.7 billion parameters. Everything is open: weights, intermediate checkpoints, training data, code and evaluations. They use a hybrid design (80% recurrent Gated DeltaNet layers, 20% full attention) and support up to 64K tokens of context with less memory.",
+        "Ai2 says the 2.7B model matches strong open models of similar size while training on fewer tokens. It’s the first of four releases in a week of fully open research, so there’s more to come."
+      ],
+      "source_label": "Ai2 on Hugging Face →",
+      "source_url": "https://huggingface.co/blog/allenai/olmicro"
+    },
+    {
+      "headline": "Google’s data centres are learning to diagnose themselves",
+      "body": [
+        "Via Jack Clark’s Import AI: Google has published details on HardwareDx, an AI system that works out which part of a machine has failed in its data centres. It’s a graph foundation model that learns across different hardware layouts, and Google reports it flags faulty parts with over 95% precision and over 95% recall.",
+        "After six months across 50+ machine-learning clusters, Google says it cut production downtime by 18.3% on GPUs and 16.1% on TPUs, and sped up hardware QA by about a quarter. Also in this issue: a benchmark from the National University of Singapore showing even the best models succeed at only about 1 in 5 simulated robot tasks."
+      ],
+      "source_label": "Import AI 483 →",
+      "source_url": "https://importai.substack.com/p/import-ai-483-googles-self-healing"
+    }
+  ]
+}
