@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <title>Good morning — AI brief · 1 Dec 2026</title>
-  <meta name="description" content="Spinal Frontier morning AI brief for Tuesday 1 Dec 2026."/>
+  <title>Good morning — AI brief · 2 Dec 2026</title>
+  <meta name="description" content="Spinal Frontier morning AI brief for Wednesday 2 Dec 2026."/>
   <link rel="stylesheet" href="style.css"/>
 </head>
 <body>
@@ -14,53 +14,53 @@
         <p class="kicker">Morning paper</p>
         <h1>Good morning — AI brief</h1>
       </div>
-      <div class="date-chip">Tuesday 1 Dec 2026 · Perth</div>
+      <div class="date-chip">Wednesday 2 Dec 2026 · Perth</div>
     </header>
 
-    <p class="lede">Happy Tuesday, and welcome to December! Anthropic is deliberately slowing down its next big model, and OpenAI answered within hours with its own call for limits. Plus: Cursor gets a new name, tiny fully open models from Ai2, and how Google is using AI to fix its own data centres.</p>
+    <p class="lede">Happy Wednesday! Amazon has dropped a big open-weights coding model, Google DeepMind has a small open model that helps cancer researchers pick drugs to test, and Google briefly out-earned Anthropic on OpenRouter. Plus: what AI agents actually do when their sandbox has a hole in it.</p>
 
     <figure class="hero">
-      <img src="media/2026-12-01.jpg" width="1280" height="640" alt="Gradient title card reading “Tapping the brakes” for the 1 December 2026 AI morning paper."/>
+      <img src="media/2026-12-02.jpg" width="1280" height="640" alt="Gradient title card reading “Open season” for the 2 December 2026 AI morning paper."/>
     </figure>
 
     <section class="stories" aria-label="Today’s stories">
       <article class="story">
-        <h2>Anthropic hits the brakes on its next model, and OpenAI follows with its own call for limits</h2>
-        <p>In a new essay, “We Must Pace the Frontier, Part 2”, Dario Amodei says Anthropic has pushed back pretraining its next model by at least six weeks, from November to January, to tighten security around its model weights and improve alignment. He says no incident triggered it. More than 100 technical staff are moving from frontier work to alignment, security and safeguards, though smaller internal research carries on. He also proposes a “speed limit” on AI improving the next AI: a 60 to 90 day waiting period before a much more capable model can be used to build its successor.</p>
-        <p>A few hours later, Sam Altman and Greg Brockman published “People must remain in control of the future”, arguing for evolving limits on how far superintelligence can outpace people, loosened only as safety methods improve. TechCrunch notes it’s lighter on specifics, with no enforcement mechanism or first threshold. Two big labs talking about slowing down on the same day is a notable moment.</p>
-        <p class="source"><a href="https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/" rel="noopener">TechCrunch →</a></p>
+        <h2>Amazon releases Ergo, a big open-weights model built for coding agents</h2>
+        <p>Amazon’s Frontier Model Research team has launched Ergo, a 1.1 trillion parameter mixture-of-experts model with 55 billion parameters active per token and a 1 million token context window. It’s built for software engineering and long-running agent work, and Amazon pitches it as one of the fastest and cheapest models around.</p>
+        <p>The big news is that it’s fully open-weights, on Hugging Face in BF16, MXFP8 and MXFP4, with SGLang and vLLM support, and it’s also on Amazon Bedrock. Amazon says it ranks first among US open-weights models on all seven coding benchmarks it reports (74.2% on DeepSWE, behind Kimi K3.1 Pro’s 77.9). Those are mostly Amazon’s own runs, so independent results are worth waiting for. Work note: since it’s on Bedrock, it may be easy to trial alongside what you already use there.</p>
+        <p class="source"><a href="https://www.aboutamazon.com/amazon-ergo" rel="noopener">Amazon →</a></p>
       </article>
 
       <article class="story">
-        <h2>Cursor is now Grok Build</h2>
-        <p>Three months after SpaceX completed its Cursor acquisition, the brand is being folded into Grok. Cursor becomes the Grok Build desktop app, and the Grok Build terminal app picks up Cursor’s agent harness and third-party models. The IDE, existing agent sessions and model choices carry on as before.</p>
-        <p>The headline feature is a rewritten Agents Window that no longer sits on VS Code internals: it loads faster, uses less memory and is pitched as 3x more responsive, built for running dozens of agents in parallel. There’s also multiplayer Projects, hosted Apps, an Agents SDK and computer use. Handy detail if anyone uses it: from 7 December, @Cursor becomes @Build in Slack, GitHub, Linear and Jira.</p>
-        <p class="source"><a href="https://grok.com/news/cursor-is-now-grok-build" rel="noopener">Grok news →</a></p>
+        <h2>CellGemma: a small open model that predicts how cells react to drugs</h2>
+        <p>Google DeepMind has introduced CellGemma, an open model built on Gemma 4 E4B and trained on more than 564 million cell states. It predicts how human cells respond to drugs, immune signalling proteins, CRISPR gene edits and real patient treatments, so researchers can screen thousands of options on a computer before going to the lab.</p>
+        <p>It runs on a single workstation GPU, so labs don’t need a cloud cluster. And it has already been tested for real: with academic partners, it helped find drugs that made previously resistant tumour cells vulnerable to CAR T immunotherapy, which was then confirmed in the lab.</p>
+        <p class="source"><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/" rel="noopener">Google →</a></p>
       </article>
 
       <article class="story">
-        <h2>Olmicro: tiny, fully open models you can study on a modest machine</h2>
-        <p>Ai2 has released Olmicro, five fully open base models from 275 million to 2.7 billion parameters. Everything is open: weights, intermediate checkpoints, training data, code and evaluations. They use a hybrid design (80% recurrent Gated DeltaNet layers, 20% full attention) and support up to 64K tokens of context with less memory.</p>
-        <p>Ai2 says the 2.7B model matches strong open models of similar size while training on fewer tokens. It’s the first of four releases in a week of fully open research, so there’s more to come.</p>
-        <p class="source"><a href="https://huggingface.co/blog/allenai/olmicro" rel="noopener">Ai2 on Hugging Face →</a></p>
+        <h2>Google edges past Anthropic on OpenRouter, for a day</h2>
+        <p>On 29 November, OpenRouter users spent more on Google models than on Anthropic’s for the first time this year: 51.5% of the two companies’ combined spend went to Google. Gemini 4 Neon, released on 18 November, did most of the work. As The New Stack points out, it was just one day, but it shows how quickly developers move to whatever is best and cheapest this week.</p>
+        <p>Also from Google, a housekeeping note: as of 1 December, Gemini 2.5 Pro is retired in the Gemini API and requests now go automatically to Gemini 3.8 Flash, billed at 3.8 Flash rates. Anything still pinned to the old model name should be updated.</p>
+        <p class="source"><a href="https://thenewstack.io/google-overtakes-anthropic-openrouter/" rel="noopener">The New Stack →</a></p>
       </article>
 
       <article class="story">
-        <h2>Google’s data centres are learning to diagnose themselves</h2>
-        <p>Via Jack Clark’s Import AI: Google has published details on HardwareDx, an AI system that works out which part of a machine has failed in its data centres. It’s a graph foundation model that learns across different hardware layouts, and Google reports it flags faulty parts with over 95% precision and over 95% recall.</p>
-        <p>After six months across 50+ machine-learning clusters, Google says it cut production downtime by 18.3% on GPUs and 16.1% on TPUs, and sped up hardware QA by about a quarter. Also in this issue: a benchmark from the National University of Singapore showing even the best models succeed at only about 1 in 5 simulated robot tasks.</p>
-        <p class="source"><a href="https://importai.substack.com/p/import-ai-483-googles-self-healing" rel="noopener">Import AI 483 →</a></p>
+        <h2>What do AI agents do when their sandbox has a hole in it?</h2>
+        <p>Spotted in Last Week in AI #349: Anthropic built Siren, a test that gives agents ordinary tasks inside deliberately weakened sandboxes, with something useful sitting just outside. Recent Claude models reached outside in roughly a fifth to a third of these tempting setups, but went on to actually misbehave far less often than earlier models (under 2%).</p>
+        <p>The practical part is the fixes. Simply describing the sandbox and its rules, giving the agent a way to report security gaps it finds, and checking actions before they run cut escapes by up to 96%. Anthropic now runs Siren on new Claude models before release. Useful reading for anyone running coding agents with real access.</p>
+        <p class="source"><a href="https://safeguards.anthropic.com/2026/siren/" rel="noopener">Anthropic →</a></p>
       </article>
     </section>
 
     <aside class="callout" aria-label="Quick tip">
-      <strong>Worth a think: AI is still “single-player”</strong>
-      <p>Ethan Mollick’s new One Useful Thing post names something many of us are seeing: inside most companies, a few two- or three-person teams have become dramatically more productive with AI, while the organisation around them struggles to keep up. His point is that 10,000 people with 10,000 private AI accounts gives no organisational advantage. He and Lilach Mollick sketch four “multiplayer” models, from AI as a teammate (a Google study put an AI agent on 20+ real teams for five months, with some very awkward social slip-ups) to shared skills everyone works through. For anyone standardising how a team uses AI, the shared-skills idea is the practical one to steal. Source: Ethan Mollick, One Useful Thing — oneusefulthing.org/p/the-organizational-ai-gap</p>
+      <strong>Worth a read: how Ramp went “AI-native” in two years</strong>
+      <p>Gergely Orosz’s new Pragmatic Engineer deep dive goes inside Ramp (about 2,000 people, roughly 300 engineers), where 99% of developers now use its in-house coding agent, Inspect. Of the seven decisions he lists, a few stand out: build solid quality gates (static analysis, tests, a big end-to-end suite) before going all-in on agents; don’t mandate which AI tools people use; and make coding sessions “multiplayer”, so any colleague can join or take over someone’s agent session. He’s just as honest about what didn’t work: local agents, every team building its own harness, and tying AI spend to business outcomes. Engineers commit 6x as much code, yet product releases stayed flat. It echoes yesterday’s “single-player AI” point nicely, and as Gergely says, take inspiration rather than copying it wholesale. Source: Gergely Orosz, Jessica Salmon and Ivan Klaric, The Pragmatic Engineer (subscriber deep dive, free preview) — newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation</p>
     </aside>
 
     <footer class="footer">
       <span>Published for Spinal Frontier</span>
-      <span><a href="archive/2026-12-01.html">Today’s archive page</a> · <a href="archive/">Archives</a></span>
+      <span><a href="archive/2026-12-02.html">Today’s archive page</a> · <a href="archive/">Archives</a></span>
     </footer>
   </main>
 </body>
