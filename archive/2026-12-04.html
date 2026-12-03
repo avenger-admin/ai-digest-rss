@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Good morning — AI brief · 4 Dec 2026 (archive)</title>
+  <meta name="description" content="Spinal Frontier morning AI brief for Friday 4 Dec 2026."/>
+  <link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+  <main class="wrap">
+    <header class="masthead">
+      <div>
+        <p class="kicker">Morning paper · archive</p>
+        <h1>Good morning — AI brief</h1>
+      </div>
+      <div class="date-chip">Friday 4 Dec 2026 · Perth</div>
+    </header>
+
+    <p class="lede">Happy Friday! US security agencies say AI labs found weaknesses in some of today’s encryption and want everyone moving to post-quantum crypto faster, Perplexity shares how it fought off an autonomous AI attacker, MiniMax launches a huge, cheap new model, and Ai2 teaches an open model to see in 3D. Plus a weekend read on whether AI is quietly killing Amazon’s famous six-pagers.</p>
+
+    <figure class="hero">
+      <img src="../media/2026-12-04.jpg" width="1280" height="640" alt="Gradient title card reading “Change the locks” for the 4 December 2026 AI morning paper."/>
+    </figure>
+
+    <section class="stories" aria-label="Today’s stories">
+      <article class="story">
+        <h2>AI labs found cracks in some encryption, and the US wants a faster move to post-quantum</h2>
+        <p>The NSA, CISA and the Office of the National Cyber Director issued a joint statement saying US AI companies have responsibly disclosed discoveries that affect the security of “some cryptography currently in use.” They say this doesn’t present “an immediate and widespread threat”, but they want organisations to speed up their move to the NIST post-quantum standards. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle all backed the call.</p>
+        <p>The agencies didn’t say which algorithms are affected. Cryptographer Filippo Valsorda reads the NSA’s advice as a hint that common 256-bit elliptic curves are weaker than thought, while Ryan Hurst cautions that the public wording doesn’t settle it. Light work callout: a good week to find out where your services still depend on classic key exchange.</p>
+        <p class="source"><a href="https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities" rel="noopener">CISA →</a></p>
+      </article>
+
+      <article class="story">
+        <h2>How Perplexity fought off an autonomous AI attacker</h2>
+        <p>Perplexity has published a postmortem of an LLM-driven agent that spent weeks probing its systems in late October and early November, looking for cloud credentials to call frontier models on Amazon Bedrock. It cycled through throwaway accounts and proxies, tested for server-side request forgery, and peaked at about 48,000 requests in 13 minutes. Perplexity’s own agent platform spotted the probing first, and Perplexity says no customer data or internal services were reached.</p>
+        <p>The twist: the attacker’s control server was left exposed, showing the same agent had already broken into two other companies. A useful reminder for any team on Bedrock that keys left in old code history are now something an agent will go looking for.</p>
+        <p class="source"><a href="https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker" rel="noopener">Perplexity →</a></p>
+      </article>
+
+      <article class="story">
+        <h2>MiniMax M4: a giant model, cheap to run, with open weights promised</h2>
+        <p>Shanghai’s MiniMax has unveiled M4, a 2.74-trillion-parameter mixture-of-experts model built for long, tool-using agent work. It’s on MiniMax’s paid API and coding plans for now, and the company says open weights will follow. VentureBeat reports M4 posts the top open-weight score on 27 of the 30 benchmarks in its technical report, and scores 80.0 on OSWorld desktop control, close to Claude Opus 5.5’s 81.8.</p>
+        <p>The headline is price and hardware: its $3.10 output rate is about a third of GPT-6.2 Sol’s, and it was tuned to run well on non-Nvidia chips. It’s more evidence that open models are catching up quickly.</p>
+        <p class="source"><a href="https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come" rel="noopener">VentureBeat →</a></p>
+      </article>
+
+      <article class="story">
+        <h2>Molmo 3 teaches an open model to understand 3D space</h2>
+        <p>Ai2 closed out its week of open releases (yesterday’s MolmoWeb 2 was another) with Molmo 3, a vision-language model with open weights, data and code. Beyond describing a photo, it can estimate how far away an object is, work out which way a surface faces, and find the same point across different camera views, even when that point is hidden. Show it photos of a kettle and it can point to where to grab it and which way to move it.</p>
+        <p>Ai2 reports it beats closed models such as Gemini 4 Argon and GPT-6 Astra at predicting depth and surface direction from a point. That matters for robotics, AR and 3D reconstruction, where knowing where things are counts as much as knowing what they are.</p>
+        <p class="source"><a href="https://huggingface.co/blog/allenai/molmo3" rel="noopener">Ai2 on Hugging Face →</a></p>
+      </article>
+
+      <article class="story">
+        <h2>Weekend read: is AI killing Amazon’s writing culture?</h2>
+        <p>In a free issue of The Pulse, Gergely Orosz looks at Amazon’s famous “six-pager” memos, read in silence at the start of meetings, and whether AI is hollowing them out. Steve Huynh, an 18-year Amazon veteran and former Principal Engineer, argues that the documents are increasingly AI-written and AI-read. Internally there’s even a nickname for it: “AI;DR” (AI; Didn’t Read).</p>
+        <p>It’s a thoughtful piece about what we lose when writing stops being thinking, and a good one to think about if your team is leaning on AI for design docs.</p>
+        <p class="source"><a href="https://newsletter.pragmaticengineer.com/p/the-pulse-is-amazons-writing-culture-2c1" rel="noopener">The Pragmatic Engineer →</a></p>
+      </article>
+    </section>
+
+
+    <footer class="footer">
+      <span>Published for Spinal Frontier</span>
+      <span><a href="../">Back to today</a> · <a href="./">Archives</a></span>
+    </footer>
+  </main>
+</body>
+</html>

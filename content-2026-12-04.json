@@ -1,0 +1,53 @@
+{
+  "title": "Good morning — AI brief",
+  "lede": "Happy Friday! US security agencies say AI labs found weaknesses in some of today’s encryption and want everyone moving to post-quantum crypto faster, Perplexity shares how it fought off an autonomous AI attacker, MiniMax launches a huge, cheap new model, and Ai2 teaches an open model to see in 3D. Plus a weekend read on whether AI is quietly killing Amazon’s famous six-pagers.",
+  "hero": "media/2026-12-04.jpg",
+  "hero_alt": "Gradient title card reading “Change the locks” for the 4 December 2026 AI morning paper.",
+  "items": [
+    {
+      "headline": "AI labs found cracks in some encryption, and the US wants a faster move to post-quantum",
+      "body": [
+        "The NSA, CISA and the Office of the National Cyber Director issued a joint statement saying US AI companies have responsibly disclosed discoveries that affect the security of “some cryptography currently in use.” They say this doesn’t present “an immediate and widespread threat”, but they want organisations to speed up their move to the NIST post-quantum standards. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle all backed the call.",
+        "The agencies didn’t say which algorithms are affected. Cryptographer Filippo Valsorda reads the NSA’s advice as a hint that common 256-bit elliptic curves are weaker than thought, while Ryan Hurst cautions that the public wording doesn’t settle it. Light work callout: a good week to find out where your services still depend on classic key exchange."
+      ],
+      "source_label": "CISA →",
+      "source_url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+    },
+    {
+      "headline": "How Perplexity fought off an autonomous AI attacker",
+      "body": [
+        "Perplexity has published a postmortem of an LLM-driven agent that spent weeks probing its systems in late October and early November, looking for cloud credentials to call frontier models on Amazon Bedrock. It cycled through throwaway accounts and proxies, tested for server-side request forgery, and peaked at about 48,000 requests in 13 minutes. Perplexity’s own agent platform spotted the probing first, and Perplexity says no customer data or internal services were reached.",
+        "The twist: the attacker’s control server was left exposed, showing the same agent had already broken into two other companies. A useful reminder for any team on Bedrock that keys left in old code history are now something an agent will go looking for."
+      ],
+      "source_label": "Perplexity →",
+      "source_url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker"
+    },
+    {
+      "headline": "MiniMax M4: a giant model, cheap to run, with open weights promised",
+      "body": [
+        "Shanghai’s MiniMax has unveiled M4, a 2.74-trillion-parameter mixture-of-experts model built for long, tool-using agent work. It’s on MiniMax’s paid API and coding plans for now, and the company says open weights will follow. VentureBeat reports M4 posts the top open-weight score on 27 of the 30 benchmarks in its technical report, and scores 80.0 on OSWorld desktop control, close to Claude Opus 5.5’s 81.8.",
+        "The headline is price and hardware: its $3.10 output rate is about a third of GPT-6.2 Sol’s, and it was tuned to run well on non-Nvidia chips. It’s more evidence that open models are catching up quickly."
+      ],
+      "source_label": "VentureBeat →",
+      "source_url": "https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come"
+    },
+    {
+      "headline": "Molmo 3 teaches an open model to understand 3D space",
+      "body": [
+        "Ai2 closed out its week of open releases (yesterday’s MolmoWeb 2 was another) with Molmo 3, a vision-language model with open weights, data and code. Beyond describing a photo, it can estimate how far away an object is, work out which way a surface faces, and find the same point across different camera views, even when that point is hidden. Show it photos of a kettle and it can point to where to grab it and which way to move it.",
+        "Ai2 reports it beats closed models such as Gemini 4 Argon and GPT-6 Astra at predicting depth and surface direction from a point. That matters for robotics, AR and 3D reconstruction, where knowing where things are counts as much as knowing what they are."
+      ],
+      "source_label": "Ai2 on Hugging Face →",
+      "source_url": "https://huggingface.co/blog/allenai/molmo3"
+    },
+    {
+      "headline": "Weekend read: is AI killing Amazon’s writing culture?",
+      "body": [
+        "In a free issue of The Pulse, Gergely Orosz looks at Amazon’s famous “six-pager” memos, read in silence at the start of meetings, and whether AI is hollowing them out. Steve Huynh, an 18-year Amazon veteran and former Principal Engineer, argues that the documents are increasingly AI-written and AI-read. Internally there’s even a nickname for it: “AI;DR” (AI; Didn’t Read).",
+        "It’s a thoughtful piece about what we lose when writing stops being thinking, and a good one to think about if your team is leaning on AI for design docs."
+      ],
+      "source_label": "The Pragmatic Engineer →",
+      "source_url": "https://newsletter.pragmaticengineer.com/p/the-pulse-is-amazons-writing-culture-2c1"
+    }
+  ]
+}
