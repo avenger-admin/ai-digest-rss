@@ -1,0 +1,53 @@
+{
+  "title": "Good morning — AI brief",
+  "lede": "Happy Monday! The encryption story from Friday has a deadline now: Chrome will stop trusting a common type of certificate key in March. Alibaba ships Qwen 4, a strong open model built to run on your own machine, Google releases MedGemma 2 for offline clinical tools, and Gemini 4 Neon is taking off with developers. Plus a good read from swyx on treating AI engineering as systems engineering.",
+  "hero": "media/2026-12-07.jpg",
+  "hero_alt": "Gradient title card reading “Monday reset” for the 7 December 2026 AI morning paper.",
+  "items": [
+    {
+      "headline": "The encryption story gets a deadline: Chrome drops P-256 CA keys in March",
+      "body": [
+        "Following last week’s warning that AI labs had found weaknesses in some cryptography, Google’s Chrome Security Team says that from 15 March 2027 Chrome will stop trusting certificate authority keys that use ECDSA P-256. Any site whose certificate chains to a P-256 CA will get a full-page warning, so it will need a new certificate from a CA that doesn’t use one. Google says it has already contacted every affected CA.",
+        "Over the weekend OpenAI and Anthropic said in a joint statement that they are moving their own systems to post-quantum crypto by the first half of 2027, years earlier than planned (CNBC). Light work callout: worth checking which CA your public endpoints and CloudFront certificates chain to."
+      ],
+      "source_label": "Google Chrome Security →",
+      "source_url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+    },
+    {
+      "headline": "Qwen 4 arrives, built to run on your own machine",
+      "body": [
+        "Alibaba’s Qwen team released Qwen4-35B-A3B on 4 December under Apache 2.0. It’s a mixture-of-experts model with about 35B parameters, of which only about 3.8B are active for each token. It takes text, images and video, and has a 1M-token context window. Hugging Face says it is comparable to much larger earlier Qwen models on many benchmarks.",
+        "It launched with support from day one in llama.cpp, MLX, vLLM, SGLang and transformers, plus GGUF and FP8 builds. That makes it one of the easiest strong open models to try locally or self-host on your own GPUs, which helps any team that can’t send code to a cloud API."
+      ],
+      "source_label": "Hugging Face →",
+      "source_url": "https://huggingface.co/blog/qwen4"
+    },
+    {
+      "headline": "MedGemma 2: an open model for clinical tools that works offline",
+      "body": [
+        "Google Research released MedGemma 2, built on Gemma 4. It goes beyond answering medical questions: it can look up patient records over FHIR, work out clinical scores from guidelines by generating code, and cite a hospital’s own guidelines. It is designed to run entirely offline, with clinicians checking its work.",
+        "Google says developers have downloaded the original MedGemma more than 10 million times and built over 1,000 models from it. Pairing an open model with local deployment is a sensible fit for healthcare, where patient data often can’t leave the building."
+      ],
+      "source_label": "Google →",
+      "source_url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
+    },
+    {
+      "headline": "Gemini 4 Neon is taking off with developers",
+      "body": [
+        "Sundar Pichai says Gemini 4 Neon passed 100 trillion tokens on Google’s APIs about two weeks after its 18 November launch, 50% faster than earlier Gemini models. He also says daily users of Antigravity, Google’s coding app, are up more than 60%.",
+        "Interconnects’ Nathan Lambert summed up the mood in a weekend note: Google catching up to Claude Opus 5.5 shows building frontier models “is not magic”, and the race is more open than it looked a month ago."
+      ],
+      "source_label": "9to5Google →",
+      "source_url": "https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says/"
+    },
+    {
+      "headline": "Good read: the case for AI systems engineering",
+      "body": [
+        "In the essay version of his AI Engineer Sydney keynote, Latent Space’s swyx steps away from the hype and asks a plain question: when you can’t use AI for something, what is holding you back? He names four limits: the model isn’t smart enough, it’s too expensive, it lacks context, or it can’t keep up with the volume. Like CPU-bound vs I/O-bound, the point is to find your real bottleneck and fix that first.",
+        "It also gives a fair answer to “where is the productivity?”: the gains show up clearly in AI labs and small teams, but most CFOs still can’t point to a return on rising AI spend. Worth 15 minutes with a coffee."
+      ],
+      "source_label": "Latent Space →",
+      "source_url": "https://lspace.beehiiv.com/p/aisys"
+    }
+  ]
+}

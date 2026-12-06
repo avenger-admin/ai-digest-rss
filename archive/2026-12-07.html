@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Good morning — AI brief · 7 Dec 2026 (archive)</title>
+  <meta name="description" content="Spinal Frontier morning AI brief for Monday 7 Dec 2026."/>
+  <link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+  <main class="wrap">
+    <header class="masthead">
+      <div>
+        <p class="kicker">Morning paper · archive</p>
+        <h1>Good morning — AI brief</h1>
+      </div>
+      <div class="date-chip">Monday 7 Dec 2026 · Perth</div>
+    </header>
+
+    <p class="lede">Happy Monday! The encryption story from Friday has a deadline now: Chrome will stop trusting a common type of certificate key in March. Alibaba ships Qwen 4, a strong open model built to run on your own machine, Google releases MedGemma 2 for offline clinical tools, and Gemini 4 Neon is taking off with developers. Plus a good read from swyx on treating AI engineering as systems engineering.</p>
+
+    <figure class="hero">
+      <img src="../media/2026-12-07.jpg" width="1280" height="640" alt="Gradient title card reading “Monday reset” for the 7 December 2026 AI morning paper."/>
+    </figure>
+
+    <section class="stories" aria-label="Today’s stories">
+      <article class="story">
+        <h2>The encryption story gets a deadline: Chrome drops P-256 CA keys in March</h2>
+        <p>Following last week’s warning that AI labs had found weaknesses in some cryptography, Google’s Chrome Security Team says that from 15 March 2027 Chrome will stop trusting certificate authority keys that use ECDSA P-256. Any site whose certificate chains to a P-256 CA will get a full-page warning, so it will need a new certificate from a CA that doesn’t use one. Google says it has already contacted every affected CA.</p>
+        <p>Over the weekend OpenAI and Anthropic said in a joint statement that they are moving their own systems to post-quantum crypto by the first half of 2027, years earlier than planned (CNBC). Light work callout: worth checking which CA your public endpoints and CloudFront certificates chain to.</p>
+        <p class="source"><a href="https://blog.google/security/keeping-https-connections-safe-in-chrome/" rel="noopener">Google Chrome Security →</a></p>
+      </article>
+
+      <article class="story">
+        <h2>Qwen 4 arrives, built to run on your own machine</h2>
+        <p>Alibaba’s Qwen team released Qwen4-35B-A3B on 4 December under Apache 2.0. It’s a mixture-of-experts model with about 35B parameters, of which only about 3.8B are active for each token. It takes text, images and video, and has a 1M-token context window. Hugging Face says it is comparable to much larger earlier Qwen models on many benchmarks.</p>
+        <p>It launched with support from day one in llama.cpp, MLX, vLLM, SGLang and transformers, plus GGUF and FP8 builds. That makes it one of the easiest strong open models to try locally or self-host on your own GPUs, which helps any team that can’t send code to a cloud API.</p>
+        <p class="source"><a href="https://huggingface.co/blog/qwen4" rel="noopener">Hugging Face →</a></p>
+      </article>
+
+      <article class="story">
+        <h2>MedGemma 2: an open model for clinical tools that works offline</h2>
+        <p>Google Research released MedGemma 2, built on Gemma 4. It goes beyond answering medical questions: it can look up patient records over FHIR, work out clinical scores from guidelines by generating code, and cite a hospital’s own guidelines. It is designed to run entirely offline, with clinicians checking its work.</p>
+        <p>Google says developers have downloaded the original MedGemma more than 10 million times and built over 1,000 models from it. Pairing an open model with local deployment is a sensible fit for healthcare, where patient data often can’t leave the building.</p>
+        <p class="source"><a href="https://blog.google/innovation-and-ai/technology/health/medgemma-2/" rel="noopener">Google →</a></p>
+      </article>
+
+      <article class="story">
+        <h2>Gemini 4 Neon is taking off with developers</h2>
+        <p>Sundar Pichai says Gemini 4 Neon passed 100 trillion tokens on Google’s APIs about two weeks after its 18 November launch, 50% faster than earlier Gemini models. He also says daily users of Antigravity, Google’s coding app, are up more than 60%.</p>
+        <p>Interconnects’ Nathan Lambert summed up the mood in a weekend note: Google catching up to Claude Opus 5.5 shows building frontier models “is not magic”, and the race is more open than it looked a month ago.</p>
+        <p class="source"><a href="https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says/" rel="noopener">9to5Google →</a></p>
+      </article>
+
+      <article class="story">
+        <h2>Good read: the case for AI systems engineering</h2>
+        <p>In the essay version of his AI Engineer Sydney keynote, Latent Space’s swyx steps away from the hype and asks a plain question: when you can’t use AI for something, what is holding you back? He names four limits: the model isn’t smart enough, it’s too expensive, it lacks context, or it can’t keep up with the volume. Like CPU-bound vs I/O-bound, the point is to find your real bottleneck and fix that first.</p>
+        <p>It also gives a fair answer to “where is the productivity?”: the gains show up clearly in AI labs and small teams, but most CFOs still can’t point to a return on rising AI spend. Worth 15 minutes with a coffee.</p>
+        <p class="source"><a href="https://lspace.beehiiv.com/p/aisys" rel="noopener">Latent Space →</a></p>
+      </article>
+    </section>
+
+
+    <footer class="footer">
+      <span>Published for Spinal Frontier</span>
+      <span><a href="../">Back to today</a> · <a href="./">Archives</a></span>
+    </footer>
+  </main>
+</body>
+</html>
