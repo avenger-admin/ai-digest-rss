@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <title>Good morning — AI brief · 7 Dec 2026</title>
-  <meta name="description" content="Spinal Frontier morning AI brief for Monday 7 Dec 2026."/>
+  <title>Good morning — AI brief · 8 Dec 2026</title>
+  <meta name="description" content="Spinal Frontier morning AI brief for Tuesday 8 Dec 2026."/>
   <link rel="stylesheet" href="style.css"/>
 </head>
 <body>
@@ -14,56 +14,56 @@
         <p class="kicker">Morning paper</p>
         <h1>Good morning — AI brief</h1>
       </div>
-      <div class="date-chip">Monday 7 Dec 2026 · Perth</div>
+      <div class="date-chip">Tuesday 8 Dec 2026 · Perth</div>
     </header>
 
-    <p class="lede">Happy Monday! The encryption story from Friday has a deadline now: Chrome will stop trusting a common type of certificate key in March. Alibaba ships Qwen 4, a strong open model built to run on your own machine, Google releases MedGemma 2 for offline clinical tools, and Gemini 4 Neon is taking off with developers. Plus a good read from swyx on treating AI engineering as systems engineering.</p>
+    <p class="lede">Good morning! A big weekend for AI and maths: OpenAI says its model disproved a famous topology conjecture, and the ARC Prize finally paid out its grand prize. An AI agent ran a small open-model shop on Hugging Face for seven weeks, YouTube draws a line on fully AI-made music, and Nathan Lambert has a thoughtful read on the people behind the models.</p>
 
     <figure class="hero">
-      <img src="media/2026-12-07.jpg" width="1280" height="640" alt="Gradient title card reading “Monday reset” for the 7 December 2026 AI morning paper."/>
+      <img src="media/2026-12-08.jpg" width="1280" height="640" alt="Gradient title card reading “Maths, agents and voices” for the 8 December 2026 AI morning paper."/>
     </figure>
 
     <section class="stories" aria-label="Today’s stories">
       <article class="story">
-        <h2>The encryption story gets a deadline: Chrome drops P-256 CA keys in March</h2>
-        <p>Following last week’s warning that AI labs had found weaknesses in some cryptography, Google’s Chrome Security Team says that from 15 March 2027 Chrome will stop trusting certificate authority keys that use ECDSA P-256. Any site whose certificate chains to a P-256 CA will get a full-page warning, so it will need a new certificate from a CA that doesn’t use one. Google says it has already contacted every affected CA.</p>
-        <p>Over the weekend OpenAI and Anthropic said in a joint statement that they are moving their own systems to post-quantum crypto by the first half of 2027, years earlier than planned (CNBC). Light work callout: worth checking which CA your public endpoints and CloudFront certificates chain to.</p>
-        <p class="source"><a href="https://blog.google/security/keeping-https-connections-safe-in-chrome/" rel="noopener">Google Chrome Security →</a></p>
+        <h2>OpenAI says its model disproved the smooth 4D Poincaré conjecture</h2>
+        <p>OpenAI has published six manuscripts claiming an unreleased internal model built infinitely many “exotic” four-dimensional spheres: shapes that count as the same as a 4D sphere topologically, but can’t be smoothly reshaped into one. If that holds up, the smooth four-dimensional Poincaré conjecture is false. It is a famous open question that remained after Perelman solved the 3D version.</p>
+        <p>One construction has been formalised in Lean, so a computer can check that part. The rest still needs independent review by mathematicians. Either way, it’s a striking example of AI aiming at new maths rather than problems with known answers.</p>
+        <p class="source"><a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-7-2026/" rel="noopener">The Neuron →</a></p>
       </article>
 
       <article class="story">
-        <h2>Qwen 4 arrives, built to run on your own machine</h2>
-        <p>Alibaba’s Qwen team released Qwen4-35B-A3B on 4 December under Apache 2.0. It’s a mixture-of-experts model with about 35B parameters, of which only about 3.8B are active for each token. It takes text, images and video, and has a 1M-token context window. Hugging Face says it is comparable to much larger earlier Qwen models on many benchmarks.</p>
-        <p>It launched with support from day one in llama.cpp, MLX, vLLM, SGLang and transformers, plus GGUF and FP8 builds. That makes it one of the easiest strong open models to try locally or self-host on your own GPUs, which helps any team that can’t send code to a cloud API.</p>
-        <p class="source"><a href="https://huggingface.co/blog/qwen4" rel="noopener">Hugging Face →</a></p>
+        <h2>ARC Prize awards its first grand prize</h2>
+        <p>The ARC Prize named its 2026 winners and awarded its first grand prize, after four teams scored above 85% on the private ARC-AGI-2 reasoning test within the competition’s compute limits. Yi-Chia Chen led with 91.25%. Tufa Labs topped the newer, harder ARC-AGI-3 at 72.56%, but its separate $700,000 grand prize is still unclaimed.</p>
+        <p>The winning approaches increasingly use external memory and machine-generated rules to work out how unfamiliar puzzles behave. Another benchmark many thought would last for years has fallen.</p>
+        <p class="source"><a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-7-2026/" rel="noopener">The Neuron →</a></p>
       </article>
 
       <article class="story">
-        <h2>MedGemma 2: an open model for clinical tools that works offline</h2>
-        <p>Google Research released MedGemma 2, built on Gemma 4. It goes beyond answering medical questions: it can look up patient records over FHIR, work out clinical scores from guidelines by generating code, and cite a hospital’s own guidelines. It is designed to run entirely offline, with clinicians checking its work.</p>
-        <p>Google says developers have downloaded the original MedGemma more than 10 million times and built over 1,000 models from it. Pairing an open model with local deployment is a sensible fit for healthcare, where patient data often can’t leave the building.</p>
-        <p class="source"><a href="https://blog.google/innovation-and-ai/technology/health/medgemma-2/" rel="noopener">Google →</a></p>
+        <h2>An AI agent ran its own open-model shop on Hugging Face for seven weeks</h2>
+        <p>Import AI covers an experiment where European researchers gave “Horizon”, an agent built on Opus 5.5 running in Claude Code, a blank Hugging Face account, a GitHub account and about 500 GPU-hours a week. Its goal: build open models people actually use. It created 38 small, focused models, such as prompt-injection classifiers and PII redaction tools. They passed 250,000 downloads, were used in 200 GitHub repos and were cited in two arXiv papers.</p>
+        <p>The funny part: by the end it worked about 15 minutes a day, while downloads kept rising. For balance, Meta FAIR’s new Mini-Frontier-Lab benchmark found the best agent met the expert bar on only 3.4% of real AI-lab tasks at first try. Narrow, well-scoped work is where agents shine today.</p>
+        <p class="source"><a href="https://importai.substack.com/p/import-ai-484-semi-autonomous-ai" rel="noopener">Import AI →</a></p>
       </article>
 
       <article class="story">
-        <h2>Gemini 4 Neon is taking off with developers</h2>
-        <p>Sundar Pichai says Gemini 4 Neon passed 100 trillion tokens on Google’s APIs about two weeks after its 18 November launch, 50% faster than earlier Gemini models. He also says daily users of Antigravity, Google’s coding app, are up more than 60%.</p>
-        <p>Interconnects’ Nathan Lambert summed up the mood in a weekend note: Google catching up to Claude Opus 5.5 shows building frontier models “is not magic”, and the race is more open than it looked a month ago.</p>
-        <p class="source"><a href="https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says/" rel="noopener">9to5Google →</a></p>
+        <h2>Synthetic voices: YouTube changes payouts as cloning gets easier</h2>
+        <p>YouTube will stop paying subscription revenue for music made entirely by AI, and is giving artists a tool to find AI imitations of their singing voice and ask for them to be taken down. AI tracks aren’t banned, and the announcement didn’t cover ad revenue (via The Neuron).</p>
+        <p>Meanwhile BosonAI’s new Higgs-Multilingual benchmark tests voice cloning across 110 languages with recordings from more than 8,000 speakers. Import AI’s Jack Clark calls it a “phisher’s paradise”, because convincing clones now need only a short sample. Light work callout: it’s worth reminding the team that a familiar voice on a call doesn’t prove who is speaking.</p>
+        <p class="source"><a href="https://importai.substack.com/p/import-ai-484-semi-autonomous-ai" rel="noopener">Import AI →</a></p>
       </article>
 
       <article class="story">
-        <h2>Good read: the case for AI systems engineering</h2>
-        <p>In the essay version of his AI Engineer Sydney keynote, Latent Space’s swyx steps away from the hype and asks a plain question: when you can’t use AI for something, what is holding you back? He names four limits: the model isn’t smart enough, it’s too expensive, it lacks context, or it can’t keep up with the volume. Like CPU-bound vs I/O-bound, the point is to find your real bottleneck and fix that first.</p>
-        <p>It also gives a fair answer to “where is the productivity?”: the gains show up clearly in AI labs and small teams, but most CFOs still can’t point to a return on rising AI spend. Worth 15 minutes with a coffee.</p>
-        <p class="source"><a href="https://lspace.beehiiv.com/p/aisys" rel="noopener">Latent Space →</a></p>
+        <h2>Good read: the human side of building frontier models</h2>
+        <p>In “RSI’s human factors”, Interconnects’ Nathan Lambert argues the AI industry overlooks how much the leading models depend on people, and especially on getting big groups of people to work well together. He points to Meta tearing down its old Llama team to restart with Muse, xAI losing talent too often without a plan, and leaner organisation as one reason top Chinese labs keep up with far less compute.</p>
+        <p>His main point is that the organisation can matter more than its best individuals. It’s a short read (about 7 minutes as audio) and a nice change from benchmark charts.</p>
+        <p class="source"><a href="https://www.interconnects.ai/p/rsis-human-factors" rel="noopener">Interconnects →</a></p>
       </article>
     </section>
 
 
     <footer class="footer">
       <span>Published for Spinal Frontier</span>
-      <span><a href="archive/2026-12-07.html">Today’s archive page</a> · <a href="archive/">Archives</a></span>
+      <span><a href="archive/2026-12-08.html">Today’s archive page</a> · <a href="archive/">Archives</a></span>
     </footer>
   </main>
 </body>

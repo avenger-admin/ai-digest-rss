@@ -1,0 +1,53 @@
+{
+  "title": "Good morning — AI brief",
+  "lede": "Good morning! A big weekend for AI and maths: OpenAI says its model disproved a famous topology conjecture, and the ARC Prize finally paid out its grand prize. An AI agent ran a small open-model shop on Hugging Face for seven weeks, YouTube draws a line on fully AI-made music, and Nathan Lambert has a thoughtful read on the people behind the models.",
+  "hero": "media/2026-12-08.jpg",
+  "hero_alt": "Gradient title card reading “Maths, agents and voices” for the 8 December 2026 AI morning paper.",
+  "items": [
+    {
+      "headline": "OpenAI says its model disproved the smooth 4D Poincaré conjecture",
+      "body": [
+        "OpenAI has published six manuscripts claiming an unreleased internal model built infinitely many “exotic” four-dimensional spheres: shapes that count as the same as a 4D sphere topologically, but can’t be smoothly reshaped into one. If that holds up, the smooth four-dimensional Poincaré conjecture is false. It is a famous open question that remained after Perelman solved the 3D version.",
+        "One construction has been formalised in Lean, so a computer can check that part. The rest still needs independent review by mathematicians. Either way, it’s a striking example of AI aiming at new maths rather than problems with known answers."
+      ],
+      "source_label": "The Neuron →",
+      "source_url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-7-2026/"
+    },
+    {
+      "headline": "ARC Prize awards its first grand prize",
+      "body": [
+        "The ARC Prize named its 2026 winners and awarded its first grand prize, after four teams scored above 85% on the private ARC-AGI-2 reasoning test within the competition’s compute limits. Yi-Chia Chen led with 91.25%. Tufa Labs topped the newer, harder ARC-AGI-3 at 72.56%, but its separate $700,000 grand prize is still unclaimed.",
+        "The winning approaches increasingly use external memory and machine-generated rules to work out how unfamiliar puzzles behave. Another benchmark many thought would last for years has fallen."
+      ],
+      "source_label": "The Neuron →",
+      "source_url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-7-2026/"
+    },
+    {
+      "headline": "An AI agent ran its own open-model shop on Hugging Face for seven weeks",
+      "body": [
+        "Import AI covers an experiment where European researchers gave “Horizon”, an agent built on Opus 5.5 running in Claude Code, a blank Hugging Face account, a GitHub account and about 500 GPU-hours a week. Its goal: build open models people actually use. It created 38 small, focused models, such as prompt-injection classifiers and PII redaction tools. They passed 250,000 downloads, were used in 200 GitHub repos and were cited in two arXiv papers.",
+        "The funny part: by the end it worked about 15 minutes a day, while downloads kept rising. For balance, Meta FAIR’s new Mini-Frontier-Lab benchmark found the best agent met the expert bar on only 3.4% of real AI-lab tasks at first try. Narrow, well-scoped work is where agents shine today."
+      ],
+      "source_label": "Import AI →",
+      "source_url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai"
+    },
+    {
+      "headline": "Synthetic voices: YouTube changes payouts as cloning gets easier",
+      "body": [
+        "YouTube will stop paying subscription revenue for music made entirely by AI, and is giving artists a tool to find AI imitations of their singing voice and ask for them to be taken down. AI tracks aren’t banned, and the announcement didn’t cover ad revenue (via The Neuron).",
+        "Meanwhile BosonAI’s new Higgs-Multilingual benchmark tests voice cloning across 110 languages with recordings from more than 8,000 speakers. Import AI’s Jack Clark calls it a “phisher’s paradise”, because convincing clones now need only a short sample. Light work callout: it’s worth reminding the team that a familiar voice on a call doesn’t prove who is speaking."
+      ],
+      "source_label": "Import AI →",
+      "source_url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai"
+    },
+    {
+      "headline": "Good read: the human side of building frontier models",
+      "body": [
+        "In “RSI’s human factors”, Interconnects’ Nathan Lambert argues the AI industry overlooks how much the leading models depend on people, and especially on getting big groups of people to work well together. He points to Meta tearing down its old Llama team to restart with Muse, xAI losing talent too often without a plan, and leaner organisation as one reason top Chinese labs keep up with far less compute.",
+        "His main point is that the organisation can matter more than its best individuals. It’s a short read (about 7 minutes as audio) and a nice change from benchmark charts."
+      ],
+      "source_label": "Interconnects →",
+      "source_url": "https://www.interconnects.ai/p/rsis-human-factors"
+    }
+  ]
+}
